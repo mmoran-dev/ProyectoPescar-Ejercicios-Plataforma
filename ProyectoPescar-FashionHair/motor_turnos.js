@@ -47,9 +47,9 @@ if (codigoCuponIngresado === "FASHION20" && turnoConfirmado === true){
 }
 
 if (turnoConfirmado === true){
-    console.log("¡Reserva confirmada con éxito!");
     console.log("Cupos restantes: ", cupoDisponible);
     console.log("Precio Base: $",precioBaseServicio);
     console.log("Descuento: $",descuento);
     console.log("Precio Final de tu reserva: $", precioFinal);
+    console.log("¡Reserva confirmada con éxito! Muchas gracias por elegirnos, te esperamos en tu turno.");
 }
